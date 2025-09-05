@@ -1,0 +1,12 @@
+export { Logo } from "./logo";
+export { DashboardIcon } from "./dashboard-icon";
+export { ArrowIcon } from "./arrow-icon";
+export { CloseIcon } from "./close-icon";
+export { ArrowDawnIcon } from "./arrow-dawn";
+export { QuizIcon } from "./quiz-icon";
+export { TestIcon } from "./test-icon";
+export { DotsIcon } from "./dots-icon";
+export { ArrowUpIcon } from "./arrow-up";
+export { PenIcon } from "./pen-icon";
+export { TrashIcon } from "./trash-icon";
+export { SearchIcon } from "./search-icon";
